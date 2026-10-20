@@ -12,7 +12,7 @@ author_profile: true
 
 Under Review
 ====
-* D. Zhu, M. Khalili, "WAQS: Weight Absorption for Quadratic Probing and Affine Steering," under review, 2026. [project page](/publication/waqs) [code](https://github.com/KhaliliMahdi/WAQS)
+* D. Zhu, M. Khalili, "WAQS: Weight Absorption for Quadratic Probing and Affine Steering," under review, 2026. [project page](/publication/waqs) [paper](https://arxiv.org/abs/2610.24367) [code](https://github.com/KhaliliMahdi/WAQS)
 
 Selected Conference Papers
 ====
