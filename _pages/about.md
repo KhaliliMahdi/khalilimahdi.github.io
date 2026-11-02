@@ -19,7 +19,7 @@ Selected Publications
 
 * D. Zhu, M. Khalili, "[WAQS: Weight Absorption for Quadratic Probing and Affine Steering](/publication/waqs)," under review, 2026. [[paper](https://arxiv.org/abs/2610.24367)] [[code](https://github.com/KhaliliMahdi/WAQS)]
 
-* D. Zhu, X. Wei, T. Xie, Z. Zhu, X. Zhang, M. Khalili, "[PORT: Preference Optimization via Robust Token-Level Reweighting](/publication/port)," *The Conference on Neural Information Processing Systems (NeurIPS)*, 2026. [[code](https://github.com/KhaliliMahdi/PORT)]
+* D. Zhu, X. Wei, T. Xie, Z. Zhu, X. Zhang, M. Khalili, "[PORT: Preference Optimization via Robust Token-Level Reweighting](/publication/port)," *The Conference on Neural Information Processing Systems (NeurIPS)*, 2026. [[paper](/files/port-neurips2026.pdf)] [[code](https://github.com/KhaliliMahdi/PORT)]
 
 * S. Gupte, X. Zhang, M. Khalili, "[When Pruning Meets Interpretability: Preserving Sparse Autoencoder Robustness in LLMs](/publication/sae-pruning)," *The Conference on Language Modeling (COLM)*, 2026. [[paper](https://arxiv.org/abs/2608.25941)] [[code](https://github.com/KhaliliMahdi/sae-robustness-under-pruning)]
 
